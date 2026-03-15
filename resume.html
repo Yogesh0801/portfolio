@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Yogesh Bandewar — Data Scientist</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" media="screen" href="style.css" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --accent: #ff004f;
+        --dark: #141414;
+        --muted: #6c757d;
+        --bg: #0f1723;
+        --card: #0b1220;
+        --glass: rgba(255, 255, 255, 0.03);
+      }
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        font-family:
+          "Open Sans",
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          "Helvetica Neue",
+          Arial;
+        background: linear-gradient(180deg, #071022 0%, #0b1220 100%);
+        color: #e6eef8;
+        -webkit-font-smoothing: antialiased;
+      }
+      .container-xl {
+        padding-top: 36px;
+        padding-bottom: 36px;
+      }
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 30px;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.02),
+          rgba(255, 255, 255, 0.01)
+        );
+        border-radius: 14px;
+        box-shadow: 0 8px 30px rgba(2, 6, 23, 0.6);
+      }
+      .hero .intro h1 {
+        margin: 0 0 8px 0;
+        font-size: 32px;
+      }
+      .hero .intro p.lead {
+        margin: 0;
+        color: var(--muted);
+      }
+      .tag {
+        display: inline-block;
+        background: var(--glass);
+        padding: 6px 10px;
+        border-radius: 8px;
+        color: var(--accent);
+        font-weight: 600;
+        margin-top: 12px;
+      }
+      .profile-pic {
+        width: 140px;
+        height: 140px;
+        border-radius: 12px;
+        object-fit: cover;
+        border: 2px solid rgba(255, 255, 255, 0.06);
+      }
+
+      /* Cards & sections */
+      .section {
+        margin-top: 28px;
+      }
+      .card-dark {
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.02),
+          rgba(255, 255, 255, 0.01)
+        );
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(2, 6, 23, 0.5);
+      }
+      .skills-list span {
+        display: inline-block;
+        margin: 6px 8px;
+        padding: 6px 10px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.02);
+        color: #cfe6ff;
+        font-weight: 600;
+        font-size: 13px;
+      }
+
+      .experience-item {
+        margin-bottom: 18px;
+      }
+      .experience-item h5 {
+        margin-bottom: 4px;
+      }
+      .muted-small {
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      footer {
+        margin-top: 36px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      /* responsive */
+      @media (max-width: 767px) {
+        .hero {
+          flex-direction: column;
+          text-align: center;
+        }
+        .hero .intro h1 {
+          font-size: 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Global Navbar linking back to index.html (base) -->
+    <nav class="navbar navbar-expand-lg" style="background: #141414">
+      <div class="container-xl">
+        <a class="navbar-brand fw-bold text-light" href="index.html#home"
+          >Yogesh Bandewar</a
+        >
+        <button
+          class="navbar-toggler bg-light"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#resumeNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="resumeNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#Myservices">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#contact">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="resume.html">Resume</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="container-xl">
+      <!-- HERO -->
+      <div class="hero">
+        <div class="intro">
+          <div class="tag">Data Scientist • Trainer</div>
+          <h1>Yogesh Bandewar</h1>
+          <p class="lead">
+            Experienced Data Scientist with expertise in Python, Machine
+            Learning, NLP, and training professionals.
+          </p>
+          <p class="muted-small">
+            Bangalore, India &nbsp; • &nbsp; +91-9827991395 &nbsp; • &nbsp;
+            <a href="mailto:bandewarg.yogesh@gmail.com" style="color: #9fd2ff"
+              >bandewarg.yogesh@gmail.com</a
+            >
+          </p>
+
+          <div style="margin-top: 12px">
+            <a
+              href="images/yogesh_CV_2026.pdf"
+              download
+              class="btn btn-outline-light btn-sm me-2"
+              >Download Resume</a
+            >
+            <a
+              href="https://www.linkedin.com/in/yogesh-bandewar-091055219/"
+              target="_blank"
+              class="btn btn-outline-light btn-sm me-2"
+              >LinkedIn</a
+            >
+            <a
+              href="https://github.com/Yogesh0801"
+              target="_blank"
+              class="btn btn-outline-light btn-sm"
+              >GitHub</a
+            >
+          </div>
+        </div>
+
+        <div class="text-end">
+          <!-- Replace src with your profile image path -->
+          <img
+            src="images/myimage.png"
+            alt="Yogesh Bandewar"
+            class="profile-pic"
+          />
+        </div>
+      </div>
+
+      <!-- TWO COLUMN LAYOUT -->
+      <div class="row section">
+        <div class="col-lg-8">
+          <!-- ABOUT -->
+          <div class="card-dark">
+            <h4>About Me</h4>
+            <p style="color: var(--muted); margin-top: 6px">
+              I am an experienced Data Scientist with strong skills in Python,
+              Machine Learning, Deep Learning and NLP. I design and deploy ML
+              solutions, build prototypes for production, and deliver training
+              sessions to teams and students. I enjoy applying data-driven
+              approaches to solve business problems and mentoring others.
+            </p>
+
+            <!-- Projects -->
+            <div style="margin-top: 12px">
+              <h5>Key Projects</h5>
+              <ul class="muted-small" style="margin-top: 8px">
+                <li>
+                  <strong>Text Classification using LSTM</strong> — Built a text
+                  classifier using TensorFlow with strong accuracy metrics.
+                </li>
+                <li>
+                  <strong>Heart Attack Prediction</strong> — Developed ML models
+                  for early detection with precision-focused evaluation.
+                </li>
+                <li>
+                  <strong>Driver Drowsiness Detection System</strong> —
+                  Real-time alerting system using OpenCV.
+                </li>
+                <li>
+                  <strong>Real-Time House Price Prediction</strong> —
+                  Web-scraping-based pricing tool.
+                </li>
+              </ul>
+            </div>
+
+            <!-- Certifications -->
+            <div style="margin-top: 12px">
+              <h5>Certifications</h5>
+              <p class="muted-small" style="margin-top: 6px">
+                • Internship On Artificial Intelligence (Pentech Solution)
+                <br />• Python for Data Science, AI & Development (IBM) <br />
+                • Machine Learning (NASSCOM) <br />• IBM Data Science
+                Professional Certificate.
+              </p>
+            </div>
+          </div>
+
+          <!-- EXPERIENCE -->
+          <div class="card-dark section">
+            <h4>Professional Experience</h4>
+
+            <div class="experience-item">
+              <h5>Sri Tulasi EdTech Pvt. Ltd. (IBM Partner)</h5>
+              <p class="muted-small">Software Trainer — Nov 2024 – Present</p>
+              <p style="color: var(--muted)">
+                Delivering training in data science and AI topics; creating
+                course content and labs; mentoring students and working on
+                internal AI projects.
+              </p>
+            </div>
+
+            <div class="experience-item">
+              <h5>Unireach Technologies Pvt. Ltd.</h5>
+              <p class="muted-small">
+                Data Scientist & Trainer — Aug 2023 – Nov 2024
+              </p>
+              <p style="color: var(--muted)">
+                Built ML solutions, performed data analysis, and conducted
+                training programs for employees and clients.
+              </p>
+            </div>
+
+            <div class="experience-item">
+              <h5>JSMIES, Hyderabad</h5>
+              <p class="muted-small">
+                Data Analyst cum Trainer — Jan 2023 – Aug 2023
+              </p>
+              <p style="color: var(--muted)">
+                Data analysis, reporting, and hands-on training for analytics
+                tools.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="col-lg-4">
+          <!-- Skills -->
+          <div class="card-dark">
+            <h5>Technical Skills</h5>
+            <div style="margin-top: 8px" class="skills-list">
+              <!-- From resume -->
+              <span>Python</span>
+              <span>Django</span>
+              <span>C</span>
+              <span>SQL / MySQL</span>
+              <span>PHP</span>
+              <span>Java</span>
+              <span>JavaScript</span>
+              <span>Machine Learning</span>
+              <span>Deep Learning</span>
+              <span>NLP (BERT, GPT)</span>
+              <span>TensorFlow</span>
+              <span>PyTorch</span>
+              <span>Keras</span>
+              <span>OpenCV</span>
+              <span>Scikit-learn</span>
+              <span>Matplotlib / Seaborn</span>
+              <span>Power BI / Tableau</span>
+            </div>
+
+            <hr style="border-color: rgba(255, 255, 255, 0.03)" />
+
+            <h6 class="mb-2">NLP & Tools</h6>
+            <p class="muted-small">
+              NLP frameworks: BERT, GPT-3, NLTK, TextBlob. ML frameworks:
+              TensorFlow, Keras, PyTorch, Scikit-learn. Visualization:
+              Matplotlib, Seaborn, Power BI, Tableau.
+            </p>
+          </div>
+
+          <!-- Education -->
+          <div class="card-dark section">
+            <h5>Education</h5>
+            <p class="muted-small">
+              <strong>Nasscom</strong> — Data Science (2021–2022)
+            </p>
+            <p class="muted-small">
+              <strong>RGPV University, Bhopal</strong> — B.Tech (2017–2021)
+            </p>
+          </div>
+
+          <!-- Languages & Hobbies -->
+          <div class="card-dark section">
+            <h6>Languages</h6>
+            <p class="muted-small">English, Hindi</p>
+
+            <h6 style="margin-top: 10px">Hobbies</h6>
+            <p class="muted-small">Singing, Cricket</p>
+          </div>
+
+          <!-- Contact Card -->
+          <div class="card-dark section">
+            <h5>Contact</h5>
+            <p class="muted-small">Bangalore, India</p>
+            <p class="muted-small">Phone: +91-9827991395</p>
+            <p class="muted-small">
+              Email:
+              <a href="mailto:bandewarg.yogesh@gmail.com" style="color: #9fd2ff"
+                >bandewarg.yogesh@gmail.com</a
+              >
+            </p>
+            <div style="margin-top: 8px">
+              <a
+                href="https://www.linkedin.com/in/yogesh-bandewar-091055219/"
+                target="_blank"
+                class="btn btn-sm btn-outline-light me-2"
+                >LinkedIn</a
+              >
+              <a
+                href="https://github.com/Yogesh0801"
+                target="_blank"
+                class="btn btn-sm btn-outline-light"
+                >GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <div>© Yogesh Bandewar — Built with ❤️ • Data Scientist & Trainer</div>
+        <div style="margin-top: 6px; color: var(--muted); font-size: 13px">
+          Content on this page populated from uploaded resume file.
+        </div>
+      </footer>
+    </div>
+
+    <!-- Bootstrap JS (bundle) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
